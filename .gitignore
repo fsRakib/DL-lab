@@ -1,0 +1,6 @@
+/.venv
+/input.csv
+/input_test.csv
+/labels.csv
+/labels_test.csv
+/model.h5
